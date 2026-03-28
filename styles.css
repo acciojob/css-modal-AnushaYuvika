@@ -1,1 +1,18 @@
 /*  your css code here. If applicable */
+.modal-header {
+	display: flex;
+	position: relative;
+	background-color: lightseagreen;
+	padding: 10px;
+}
+.close-modal {
+	position: absolute;
+	right: 10px;
+	top: 30%;
+}
+.modal-content {
+	padding: 20px;
+	border: 1px solid black;
+	margin: 10% 0;
+	visibility: hidden;
+}
